@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://fx4ognsa0tl4"]
+
+[ext_resource type="Script" uid="uid://buci6h0cm63cg" path="res://scripts/PlayerController.cs" id="1_3vyb7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
+size = Vector2(24, 48)
+
+[node name="player" type="CharacterBody2D" unique_id=214019968]
+position = Vector2(400, 300)
+script = ExtResource("1_3vyb7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=448195172]
+shape = SubResource("RectangleShape2D_g2els")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=156549343]
+texture_filter = 1
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1200411170]
+zoom = Vector2(2, 2)
